@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Pet Uncle",
+    "slug": "pet-uncle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "petuncle",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4A90D9"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.petuncle.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Pet Uncle needs camera access to analyze your pet's symptoms and provide health guidance.",
+        "NSPhotoLibraryUsageDescription": "Pet Uncle needs photo library access to select images of your pet for analysis."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4A90D9"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.petuncle.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Pet Uncle needs camera access to analyze your pet's symptoms."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pet Uncle needs photo library access to select images of your pet."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
